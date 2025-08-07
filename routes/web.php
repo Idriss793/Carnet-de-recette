@@ -1,0 +1,10 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\RecetteController;
+
+Route::get('/', function () {
+    return view('site.index');
+});
+
+Route::resource('recette', RecetteController::class);
