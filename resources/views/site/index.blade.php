@@ -30,7 +30,7 @@
         @endif
     
         
-        @if (isset($recette))
+        <!-- @if (isset($recette))
             <div class="card" style="width: 22rem;">
                 <img src="{{asset('img/image.png')}}" class="card-img-top" alt="...">
                 <div class="card-body">
@@ -41,7 +41,7 @@
                     <a href="#" class="btn btn-danger">Retirer</a>
                 </div>
             </div>
-        @else
+        @else -->
             <div class="row">
                 @foreach ($recettes as $recette)
                     <div class="col-md-4 mb-4">
@@ -66,7 +66,7 @@
                 @endforeach
                  
             </div>
-        @endif
+        <!-- @endif -->
 
    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
